@@ -86,7 +86,7 @@ section > .wrap > h2 {
   padding: 18px 20px;
   margin-bottom: 14px;
 }
-.card h3 { margin: 0 0 6px; font-size: 19px; }
+.card h3, .project h2 { margin: 0 0 6px; font-size: 19px; }
 .card p { margin: 0 0 8px; color: #D8DBDF; }
 .card p:last-child { margin-bottom: 0; }
 .card .note { color: var(--muted); font-size: 14px; }
@@ -110,7 +110,7 @@ section > .wrap > h2 {
 /* ---------- Title block ---------- */
 .hero { padding: 44px 0 10px; }
 .hero .kicker { font-size: 13px; }
-.hero h1 { font-size: clamp(40px, 7vw, 64px); margin: 6px 0 10px; line-height: 1.05; }
+.hero > .wrap > h2 { font-size: clamp(40px, 7vw, 64px); margin: 6px 0 10px; line-height: 1.05; }
 .hero .date-line { color: var(--muted); font-size: 17px; margin: 0 0 16px; }
 .pills { display: flex; flex-wrap: wrap; gap: 10px; }
 .pill {
@@ -212,7 +212,8 @@ ul.clean li .item-meta { color: var(--muted); font-size: 14px; }
 .timer-box .btn { margin: 0 6px; }
 
 /* ---------- Project cards ---------- */
-.project h3 .status { color: var(--yellow); font-size: 14px; font-weight: 600; }
+#projects, #softr { scroll-margin-top: 12rem; }
+#projects-title { font-size: clamp(32px, 5vw, 42px); line-height: 1.15; margin: 0 0 18px; }
 .project .next { border-left: 3px solid var(--yellow); padding-left: 12px; margin: 12px 0; }
 .project .next b { color: var(--yellow); }
 .project .links { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 10px; }
@@ -220,6 +221,16 @@ ul.clean li .item-meta { color: var(--muted); font-size: 14px; }
 .project .links span.plain { color: var(--muted); }
 .studios { color: var(--muted); font-size: 14px; }
 .small-notes .card p { font-size: 15px; }
+.softr-overview { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 34%); gap: 12px; }
+.softr-overview figure { margin: 0; }
+.softr-overview img { display: block; width: 100%; height: auto; border-radius: 8px; }
+.softr-overview figcaption { color: var(--muted); font-size: 12px; margin-top: 4px; }
+.project-details { border-top: 1px solid var(--border); margin-top: 12px; padding-top: 10px; font-size: 14px; }
+.project-details summary { color: var(--cyan); cursor: pointer; }
+.project-details dl { margin: 12px 0 0; }
+.project-details dt { font-weight: 700; }
+.project-details dd { color: #D8DBDF; margin: 0 0 8px; }
+.project-details dd:last-child { margin-bottom: 0; }
 
 /* ---------- Toolkit ---------- */
 .tool-row { display: flex; gap: 14px; align-items: flex-start; }
